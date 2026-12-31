@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111c33"><meta name="robots" content="noindex,noimageindex">
+<title>Moonlit • For Divi</title><link rel="stylesheet" href="garden.css">
+</head><body>
+<main id="game">
+<div id="world"><div id="girl"><img src="plant7.webp" alt=""></div></div>
+<header><div><h1>Moonlit</h1><small>FOR DIVI &nbsp; · &nbsp; 2027</small></div>
+<div class="tools">
+<button id="clock" title="Time of day" class="glass" aria-label="Change time of day"><svg viewBox="0 0 24 24"><path d="M19 15A9 9 0 0 1 9 4a8.5 8.5 0 1 0 10 11Z"/><path d="M17 3v6m-3-3h6m1 4v2m-1-1h2"/></svg></button>
+<button id="hint" title="Hint" aria-label="Show a hint" class="glass"><svg viewBox="0 0 24 24"><path d="M9 17C9 14 5.5 13 5.5 9a6.5 6.5 0 1 1 13 0c0 4-3.5 5-3.5 8ZM10 20h4m-3 2h2M10 9l2 2 2-2m-2 2v5"/></svg></button></div></header>
+<div id="message" class="glass" role="status"></div>
+<footer><div id="prompt"></div>
+<nav><div id="travel" class="glass"><button id="prev" aria-label="Previous garden">‹</button><div><span id="place"></span><div id="dots"></div></div><button id="next" aria-label="Next garden">›</button></div>
+<button id="basket" class="glass"><img src="plant0.webp" alt=""><span>Bouquet <b id="total"></b></span></button></nav></footer>
+</main>
+<div id="shade" hidden><article role="dialog" aria-modal="true" aria-label="Garden" id="card" tabindex="-1"></article></div>
+<script>if(location.protocol==="file:")document.write('<script src="local.js"><\/script>')</script><script src="garden.js"></script><script src="studio.js"></script></body></html>
